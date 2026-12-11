@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Coming into the public domain</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Creators and works that enter the public domain on 1 January, grouped by copyright rule and country. A guide, not legal advice.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<h1>Coming into the public domain</h1>
+<p class="lede">Each 1 January, the copyright on some creators and works runs out. This page lists who and what, by year, rule and country. Data comes from Wikidata.</p>
+<p class="guide"><strong>This is a guide, not legal advice.</strong> Rules have exceptions: wartime extensions, anonymous works, unpublished works, and works by several authors. Check the sources before you rely on a date. <a href="#notes">Read the notes below the list.</a></p>
+</header>
+
+<main>
+<section aria-label="Choose a year" class="controls">
+<h2 class="label">Year</h2>
+<div id="years" class="row" role="group" aria-label="Year"></div>
+<p id="builtinfo" class="small"></p>
+</section>
+
+<section aria-label="Choose a rule" class="controls">
+<h2 class="label">Rule</h2>
+<div id="rules" class="row" role="group" aria-label="Copyright rule"></div>
+<div id="ruletext" class="ruletext" aria-live="polite"></div>
+</section>
+
+<section aria-label="Filters" class="controls">
+<h2 class="label">Filter</h2>
+<div id="cats" class="row" role="group" aria-label="Kind of creator"></div>
+<div class="row fields">
+<label>Search <input id="q" type="search" autocomplete="off" placeholder="Name"></label>
+<label>Country <select id="country"></select></label>
+<label>Order <select id="order"><option value="group">Group by country</option><option value="fame">Most widely known first</option></select></label>
+</div>
+</section>
+
+<p id="count" class="count" aria-live="polite"></p>
+<div id="list"><p>Loading.</p></div>
+<noscript><p>This page needs JavaScript to show the lists.</p></noscript>
+</main>
+
+<footer id="notes">
+<h2>Notes</h2>
+<h3>How the lists are made</h3>
+<p>A script asks Wikidata for people in five groups (writers, composers, painters and other artists, film people, photographers) who died in the year that matches each rule. It keeps people who have articles in at least six Wikipedia language editions or sister projects. That keeps the lists to widely known names, so many lesser-known creators are missing. The script also asks for works published 95 years before the chosen year. The data is saved as static files in <code>data/</code> and rebuilt each December. The page makes no calls to Wikidata when you use it.</p>
+<h3>Which rule applies to you</h3>
+<p>The term depends on the country where you want to use a work, not on the creator's citizenship. A creator is listed under one country, the first current state in their Wikidata record. Their other countries show beside the name. Most countries use the death year of the creator plus a set number of years, counted from 1 January of the next year. A creator who died in 1956 is free in a life + 70 country on 1 January 2027.</p>
+<p>Some countries changed their term and did not bring back works that were already free. Japan, South Korea, Canada, Mexico and Australia are examples. Nobody in these lists enters their public domain through a plain death-year count, and Australia has a cut-off of its own: its life + 70 rule covers only creators who died in 1955 or later. Check the country's own law.</p>
+<h3>Exceptions this page does not track</h3>
+<ul>
+<li>Wartime extensions. France adds years for the two world wars and 30 years for composers and writers recognised as killed for France. Russia adds four years for people who served in the Second World War and for some who were repressed.</li>
+<li>Anonymous and pseudonymous works, corporate works and works with several authors. Most countries count these from publication, or from the death of the last author.</li>
+<li>Unpublished works. The UK protects some works that were never published until 2039.</li>
+<li>Different terms for photographs, films and sound recordings in some countries.</li>
+<li>Moral rights, trademarks, and rights in editions, translations and arrangements. A work in the public domain may still have a protected translation or edition.</li>
+<li>Life + 100 (Mexico) does not apply to anyone in these years. Authors who died before 2003 were already free there.</li>
+</ul>
+<h3>Sources and further reading</h3>
+<p>Data: <a href="https://www.wikidata.org/">Wikidata</a> (CC0) and <a href="https://www.wikipedia.org/">Wikipedia</a>. Terms by country: <a href="https://en.wikipedia.org/wiki/List_of_countries%27_copyright_length">List of countries' copyright length</a>. United States dates: the <a href="https://guides.library.cornell.edu/copyright/publicdomain">Cornell copyright term chart</a>.</p>
+<p>The code and data are free to copy. Licence: <a href="LICENSE">Viral Public License</a>. Source and the data script: <a href="https://github.com/myceliation/public-domain-day">github.com/myceliation/public-domain-day</a>. This is the first page of a planned copyright status register.</p>
+</footer>
+<script src="app.js"></script>
+</body>
+</html>
