@@ -16,7 +16,7 @@ import urllib.parse
 import urllib.request
 
 ENDPOINT = "https://query.wikidata.org/sparql"
-AGENT = "public-domain-day-builder/1.0"
+AGENT = "pdd-builder/1.0"
 DATA = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data")
 
 TERMS = [50, 60, 70, 80]      # years after death

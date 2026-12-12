@@ -4,7 +4,7 @@ A page that lists the creators and works entering the public domain on 1 January
 
 This is a guide, not legal advice. Rules have exceptions: wartime extensions, anonymous works, unpublished works.
 
-Live page: https://myceliation.github.io/public-domain-day/
+Live page: https://myceliation.github.io/pdd/
 
 ## Files
 
